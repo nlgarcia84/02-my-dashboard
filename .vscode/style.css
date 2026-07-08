@@ -1,0 +1,148 @@
+/* ==========================================================
+   APC Customize UI++
+   Minimal UI inspired by Vercel / Zed / Warp
+   ========================================================== */
+
+/* ---------- Global ---------- */
+
+.monaco-workbench {
+  letter-spacing: 0.2px;
+}
+
+/* ---------- Sidebar ---------- */
+
+.part.sidebar {
+  padding-top: 8px !important;
+  border: none !important;
+}
+
+.part.sidebar .title-label h2 {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.monaco-list-row {
+  height: 24px !important;
+  border-radius: 8px;
+  margin: 2px 6px;
+}
+
+.monaco-list-row.focused,
+.monaco-list-row.selected {
+  border-radius: 8px !important;
+}
+
+.monaco-list-row:hover {
+  border-radius: 8px !important;
+}
+
+/* ---------- Explorer ---------- */
+
+.explorer-folders-view .monaco-list-row {
+  padding-left: 4px !important;
+}
+
+/* Reduce indentation */
+
+.monaco-tl-indent {
+  width: 12px !important;
+}
+
+/* ---------- Tabs ---------- */
+
+.tabs-container {
+  padding: 6px 8px 0 8px !important;
+}
+
+.tab {
+  border-radius: 10px !important;
+  margin-right: 6px !important;
+  height: 32px !important;
+  border: none !important;
+}
+
+.tab.active {
+  border-radius: 10px !important;
+}
+
+/* ---------- Editor ---------- */
+
+.editor-group-container .title {
+  height: 38px !important;
+}
+
+.monaco-editor {
+  padding-top: 4px;
+}
+
+/* ---------- Activity Bar ---------- */
+
+.activitybar {
+  border: none !important;
+}
+
+.activitybar .action-item {
+  margin: 6px 0 !important;
+}
+
+/* ---------- Panel ---------- */
+
+.panel {
+  border: none !important;
+}
+
+/* ---------- Status Bar ---------- */
+
+.part.statusbar {
+  border: none !important;
+  height: 26px !important;
+}
+
+/* ---------- Scrollbars ---------- */
+
+.slider {
+  border-radius: 999px !important;
+}
+
+/* ---------- Inputs ---------- */
+
+.monaco-inputbox {
+  border-radius: 8px !important;
+}
+
+/* ---------- Command Palette ---------- */
+
+.quick-input-widget {
+  border-radius: 14px !important;
+  overflow: hidden;
+}
+
+/* ---------- Notifications ---------- */
+
+.notifications-toasts .notification-toast {
+  border-radius: 14px !important;
+}
+
+/* ---------- Lists ---------- */
+
+.monaco-list {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+/* ---------- Breadcrumbs ---------- */
+
+.breadcrumbs-control {
+  padding-left: 6px !important;
+}
+
+/* ---------- Remove borders ---------- */
+
+.split-view-view,
+.editor-group-container,
+.editor-instance,
+.editor-group-watermark {
+  border: none !important;
+}
